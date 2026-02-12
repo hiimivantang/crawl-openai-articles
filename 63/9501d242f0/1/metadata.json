@@ -1,0 +1,37 @@
+{
+  "cli_version": "0.4.2",
+  "checkpoint_id": "639501d242f0",
+  "session_id": "fd9e1bd9-820c-4992-ba35-5afbe9afa022",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-12T17:46:28.086676Z",
+  "branch": "ralph/crawl-openai-articles",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "README.md",
+    "output/.gitkeep",
+    "prd.json",
+    "requirements.txt",
+    "scripts/ralph/progress.txt",
+    "src/__init__.py",
+    "src/__pycache__/__init__.cpython-314.pyc",
+    "src/__pycache__/main.cpython-314.pyc",
+    "src/main.py"
+  ],
+  "agent": "Claude Code",
+  "token_usage": {
+    "input_tokens": 17,
+    "cache_creation_tokens": 15121,
+    "cache_read_tokens": 400070,
+    "output_tokens": 140,
+    "api_call_count": 16
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-12T17:46:28.077468Z",
+    "agent_lines": 0,
+    "human_added": 0,
+    "human_modified": 41,
+    "human_removed": 82,
+    "total_committed": 41,
+    "agent_percentage": 0
+  }
+}
