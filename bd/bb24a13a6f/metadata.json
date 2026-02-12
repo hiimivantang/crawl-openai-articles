@@ -3,11 +3,12 @@
   "checkpoint_id": "bdbb24a13a6f",
   "strategy": "manual-commit",
   "branch": "ralph/fix-article-discovery",
-  "checkpoints_count": 4,
+  "checkpoints_count": 5,
   "files_touched": [
     ".claude/settings.local.json",
     ".progress.txt.swp",
     "prd.json",
+    "progress.txt",
     "src/discovery.py",
     "src/extractor.py",
     "tasks/prd-fix-article-discovery.md"
@@ -26,13 +27,20 @@
       "context": "/bd/bb24a13a6f/1/context.md",
       "content_hash": "/bd/bb24a13a6f/1/content_hash.txt",
       "prompt": "/bd/bb24a13a6f/1/prompt.txt"
+    },
+    {
+      "metadata": "/bd/bb24a13a6f/2/metadata.json",
+      "transcript": "/bd/bb24a13a6f/2/full.jsonl",
+      "context": "/bd/bb24a13a6f/2/context.md",
+      "content_hash": "/bd/bb24a13a6f/2/content_hash.txt",
+      "prompt": "/bd/bb24a13a6f/2/prompt.txt"
     }
   ],
   "token_usage": {
-    "input_tokens": 31,
-    "cache_creation_tokens": 29638,
-    "cache_read_tokens": 490494,
-    "output_tokens": 1629,
-    "api_call_count": 19
+    "input_tokens": 60,
+    "cache_creation_tokens": 51943,
+    "cache_read_tokens": 1329322,
+    "output_tokens": 1841,
+    "api_call_count": 47
   }
 }
