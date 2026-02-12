@@ -1,0 +1,27 @@
+{
+  "cli_version": "0.4.2",
+  "checkpoint_id": "bdbb24a13a6f",
+  "strategy": "manual-commit",
+  "branch": "ralph/fix-article-discovery",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "src/discovery.py",
+    "src/extractor.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/bd/bb24a13a6f/0/metadata.json",
+      "transcript": "/bd/bb24a13a6f/0/full.jsonl",
+      "context": "/bd/bb24a13a6f/0/context.md",
+      "content_hash": "/bd/bb24a13a6f/0/content_hash.txt",
+      "prompt": "/bd/bb24a13a6f/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 8,
+    "cache_creation_tokens": 8039,
+    "cache_read_tokens": 126395,
+    "output_tokens": 386,
+    "api_call_count": 6
+  }
+}
