@@ -1,6 +1,12 @@
 """Main entry point for the OpenAI articles crawler."""
 
+import time
+
+from playwright.sync_api import sync_playwright
+
+from src.converter import save_as_markdown
 from src.discovery import discover_urls
+from src.extractor import extract_article
 from src.url_list import read_manual_urls
 
 
@@ -31,7 +37,53 @@ def main() -> None:
 
     # Merge and deduplicate
     all_urls = merge_urls(discovered, manual)
-    print(f"Total unique URLs to crawl: {len(all_urls)}")
+    total = len(all_urls)
+    print(f"Total unique URLs to crawl: {total}")
+
+    if not all_urls:
+        print("No URLs to crawl. Exiting.")
+        return
+
+    # Crawl each article with a shared browser instance
+    success_count = 0
+    fail_count = 0
+
+    with sync_playwright() as pw:
+        browser = pw.chromium.launch(headless=True)
+
+        for i, url in enumerate(all_urls, start=1):
+            try:
+                print(f"\nCrawling {i}/{total}: {url}")
+                article = extract_article(url, browser=browser)
+
+                if article is None:
+                    print(f"  Failed to extract content from {url}")
+                    fail_count += 1
+                else:
+                    title = article["title"]
+                    print(f"  Extracted: {title}")
+                    saved = save_as_markdown(title, article["html_content"])
+                    if saved:
+                        success_count += 1
+                    else:
+                        fail_count += 1
+
+            except Exception as e:
+                print(f"  Error processing {url}: {e}")
+                fail_count += 1
+
+            # Rate limit: wait between requests
+            if i < total:
+                time.sleep(1.5)
+
+        browser.close()
+
+    # Print final summary
+    print("\n=======================")
+    print("Crawl Complete!")
+    print(f"  Total URLs discovered: {total}")
+    print(f"  Successfully saved:    {success_count}")
+    print(f"  Failed/skipped:        {fail_count}")
 
 
 if __name__ == "__main__":
