@@ -1,0 +1,28 @@
+{
+  "cli_version": "0.4.2",
+  "checkpoint_id": "2db9ec36386c",
+  "strategy": "manual-commit",
+  "branch": "ralph/crawl-openai-articles",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "prd.json",
+    "progress.txt",
+    "src/main.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/2d/b9ec36386c/0/metadata.json",
+      "transcript": "/2d/b9ec36386c/0/full.jsonl",
+      "context": "/2d/b9ec36386c/0/context.md",
+      "content_hash": "/2d/b9ec36386c/0/content_hash.txt",
+      "prompt": "/2d/b9ec36386c/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 14,
+    "cache_creation_tokens": 16784,
+    "cache_read_tokens": 346971,
+    "output_tokens": 91,
+    "api_call_count": 13
+  }
+}
