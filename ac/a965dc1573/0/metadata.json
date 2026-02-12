@@ -1,0 +1,31 @@
+{
+  "cli_version": "0.4.2",
+  "checkpoint_id": "aca965dc1573",
+  "session_id": "a97b3eba-5778-43bd-9be1-31e57e26b4a6",
+  "strategy": "manual-commit",
+  "created_at": "2026-02-12T18:18:10.351396Z",
+  "branch": "ralph/fix-article-discovery",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "prd.json",
+    "progress.txt",
+    "src/discovery.py"
+  ],
+  "agent": "Claude Code",
+  "token_usage": {
+    "input_tokens": 31,
+    "cache_creation_tokens": 44254,
+    "cache_read_tokens": 1299285,
+    "output_tokens": 304,
+    "api_call_count": 30
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-02-12T18:18:10.312788Z",
+    "agent_lines": 86,
+    "human_added": 570,
+    "human_modified": 23,
+    "human_removed": 0,
+    "total_committed": 679,
+    "agent_percentage": 12.665684830633284
+  }
+}
